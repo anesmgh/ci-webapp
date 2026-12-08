@@ -1,5 +1,6 @@
 <html>
 <body>
-<h2>Hello World!</h2>
+<h1>Application Web CI - Version 2</h1>
+<p>Cette version a été envoyée sur GitHub par un push.</p>
 </body>
 </html>
